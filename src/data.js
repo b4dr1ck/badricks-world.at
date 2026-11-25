@@ -1,5 +1,14 @@
 export const imgData = [
   {
+    file:"society.png",
+    title: "Social Classes",
+    description:
+    "There is a famous quote from the medieval which says 'Tu Supplex Ora, Tu Protege, Tuque Labora'"+
+    "which means something like 'You pray, you protect, and you work' and describes the social classes of the medieval society. " +
+    "I also wanted to make a picture about this since I heard this quote for the first time. " +
+    "I also think it would be a nice idea for a tattoo, so I decided to make it a bit like a tattoo design. "
+  },
+  {
     file:"beholder.png",
     title: "Eye Of The Beholder",
     description:
