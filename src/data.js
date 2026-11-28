@@ -1,5 +1,13 @@
 export const imgData = [
   {
+    file:"vicious.png",
+    title: "Vicious",
+    description:
+    "Was in the mood to create a dog (especially a Doberman) with an reference photo I found on the internet. " +
+    "It was a quick work I did in one session." +
+    "It's a bit of a tribute to my 'vicious' dogs Lucas and Maja"
+  },
+  {
     file:"society.png",
     title: "Social Classes",
     description:
