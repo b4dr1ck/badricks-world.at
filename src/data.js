@@ -1,5 +1,13 @@
 export const imgData = [
   {
+    file:"dontLaugh.png",
+    title:"Don't Laugh At Me",
+    description:
+    "It started with the monkey-like face near the center, which was just a doodle I made while I was bored. " +
+    "Then I decided to work it out further and added some more faces and details. " +
+    "Later I had the idea to make all faces smile and give them a yellowish color to make them look like a smiley or emoji. "
+  },
+  {
     file:"vicious.png",
     title: "Vicious",
     description:
